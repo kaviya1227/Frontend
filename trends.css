@@ -1,0 +1,473 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+#trend{
+    width: 100%;
+    height: 150px;
+    background: #000;
+    h1{
+        text-align: center;
+        color: white;
+        padding: 30px;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    }
+    #nav{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        line-height: 20px;
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        p{
+            color: white;
+        }
+    }
+}
+#sale{
+    width: 100%;
+    height: 450px;
+    margin-top: 50px;
+    img{
+        width: 100%;
+        height: 100%;
+        /* object-fit:cover; */
+
+    }
+}
+#trends{
+    width: 100%; 
+    height: 300px;
+    margin-top: 50px;
+
+    img{
+        width: 100%;
+        height: 100%;
+        object-fit:cover;
+        border-radius: 20px;
+
+    }
+}
+#store{
+    width: 100%;
+    /* height: 100px; */
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    .sto{
+        width: 700px;
+        height: 100px;
+        margin-top: -150px;
+        font-size: 30px;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        color: rgb(255, 255, 255);
+        display: flex;
+        justify-content: center;
+        
+
+    }
+
+}
+#searchCon{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: -80px;
+    
+    
+    .searches{
+        width: 700px;
+        /* height: 120px; */
+        border: 1px solid black;
+        border-radius: 10px;
+        background-color: white;
+        color: black;
+
+        .search{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 20px;
+            border: 1px solid black;
+            border-radius: 10px;
+            
+        }
+        .btn{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px;
+
+            .schbtn{
+                border: 1px solid black;
+                background: #000;
+                width: 80px;
+                text-align: center;
+                height: 35px;
+                color: white;
+                padding: 5px;
+                border-radius: 5px;
+            }
+        }
+    }
+
+}
+#place{
+    width: 100%;
+    .particularP{
+    margin-top: 50px;
+    /* padding: 10px; */
+    width:100%;
+    background: #f9f9f9;;
+    display: flex;
+    justify-content: space-evenly;
+    align-items:start;
+    /* height: 100%;     */
+    border-radius: 10px;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    .pp{
+        width: 350px;
+        /* height: 420px; */
+        line-height: 30px;
+        padding: 10px;
+        #image{
+        width: 340px;
+        height: 200px;
+        img{
+            width: 100%;
+            height: 100%;
+            border-radius: 10px;
+        }
+    }
+
+ }   
+}
+}
+#line{
+    margin-top: 30px;
+    width: 100%;
+    height: 50px;
+    background: #f9f9f9;
+}
+#collections{
+    margin-top: 20px;
+    p{
+        text-align: center;
+        font-size: 30px;
+
+    }
+    
+}
+#worm{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    /* gap: 10px; */
+    margin-top: 10px;
+    .choose{
+        width:300px;
+        height: 50px;
+        display: flex;
+        justify-content:space-evenly;
+        align-items: center;
+        flex-wrap: wrap;
+        /* border: 1px solid black; */
+        .wom{
+            border: 1px solid black;
+            border-radius: 30px;
+            width: 70px;
+            height: 30px;
+            text-align: center;
+            padding: 3px;
+            background: #000;
+            color: white;
+            
+        }
+        .men{
+            border: 1px solid black;
+            border-radius: 30px;
+            width: 70px;
+            height: 30px;
+            text-align: center;
+            padding: 3px;
+        }
+        .kid{
+            border: 1px solid black;
+            border-radius: 30px;
+            width: 70px;
+            height: 30px;
+            text-align: center;
+            padding: 3px;
+        }
+
+    }
+}
+#pictures{
+    width: 100%;
+    margin-top: 10px;
+    padding: 20px;
+    display: flex;
+    justify-content: start;
+        .imgs{
+        width: 400px;
+        /* height: 300px; */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px;
+        /* padding: 10px; */
+        /* border: 1px solid black; */
+        border-radius: 10px;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+    }
+}
+    
+
+#line1{
+    margin-top: 30px;
+    width: 100%;
+    height: 50px;
+    background: #f3eded;
+}
+#brand{
+    margin-top: 20px;
+    p{
+        text-align: center;
+        font-size: 30px;
+
+    }
+    
+}
+#explore{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20PX;
+    #exp{
+        width: 95%;
+        height: 200px;
+        background: #f9f9f9;;
+        border-radius: 20px;
+        img{
+            width: 100%;
+            height: 100%;
+        }
+
+    }
+
+}
+#about{
+    width: 100%;
+    height: 250px;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    .trends{
+        width: 170px;
+        height: 60px;
+        
+        img{
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    #abCon{
+        /* width: 1400px;
+        height: 130px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 20px; */
+
+        .abus{
+        margin-top: 20px;
+        width: 350px;
+        height: 100px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        line-height: 30px;
+
+       
+    }
+    }
+    
+}
+.find{
+    width: 200px;
+    height: 150px;
+    border: 1px solid black;
+    line-height: 50px;
+    margin-left: 1200px;
+    margin-top: -180px;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 550px) {
+    #trend{
+        width: 100%;
+        height: auto;
+        padding: 20px 10px;
+    }
+
+    #trend h1{
+        font-size: 28px;
+        padding: 20px 0;
+        /* text-align: center; */
+    }
+
+    #trend #nav{
+        /* gap: 15px; */
+        line-height: 25px;
+        flex-direction: column;
+        /* justify-content: center; */
+    }
+
+    #trend #nav p{
+        font-size: 16px;
+    }
+    #sale{
+        margin-top: 15px;
+        width: 100%;
+        height: auto;
+        padding: 10px;
+    }
+    #trends{
+        margin-top: 10px;
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        
+    }
+    #store .sto{
+        font-size: 18px;
+    }
+    #searchCon {
+    width: 100%;
+    padding: 20px;
+    height: auto;
+    }
+    #place .particularP{
+        flex-direction: column;
+        padding: 5px;
+
+
+    }
+    #place .particularP .pp{
+        width: 110%;
+        height: auto;
+        /* padding: 20px; */
+    }
+    #place .particularP .pp #image{
+        width: 90%;
+        /* height: auto; */
+        /* padding: 20px; */
+    }
+    #place .particularP .pp p{
+        font-size: 14px;
+        width: 90%;
+    }
+    #brand p{
+    font-size: 20px;
+    }
+    #explore #exp{
+        height: auto;
+    }
+    #collections {
+        p {
+            text-align: center;
+            font-size: 20px;
+        }
+    }
+    #pictures .imgs{
+        flex-direction: column;
+        padding: 0px;
+        width: 95%;
+        margin-top: -20px;
+        height: auto;
+    }
+
+}
+
+
+   
